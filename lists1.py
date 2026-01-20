@@ -1,0 +1,12 @@
+list1 = []
+print(list1)
+
+list2 = [1,2,3,4,5]
+print(list2)
+
+list3 = [1,2,3,4,5,6]*3
+print(list3)
+
+list4 = [1,3,6,8]
+list4 = list4[::-1]
+print(list4)
